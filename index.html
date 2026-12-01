@@ -119,6 +119,19 @@
   .study p + p { margin-top: 0.7rem; }
   .study .headline { margin: 0.25rem 0 0; color: var(--ink); }
   .study .headline + p { margin-top: 0.55rem; }
+  .study .label { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .study .label a.src {
+    flex: none;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 0.15rem 0.55rem;
+    border: 1.5px solid var(--pine);
+    border-radius: 5px;
+  }
+  .study .label a.src:hover { background: var(--pine); color: var(--paper); }
 
   .places { margin: 1rem 0 0; padding: 0; list-style: none; }
   .places li {
@@ -211,13 +224,13 @@
     <p>Of everything I found, I’m focusing on the two biggest money leaks he already wants fixed. The delivery apps take 30% of every order they bring in. And to make sure his suppliers aren’t overcharging him, he drives to stores like Restaurant Depot to compare prices. I’m starting with a tool that reads his supplier invoices and flags any price increase.</p>
   </section>
   <section class="study">
-    <h3><a href="https://github.com/mabdulrehman08/GeneSleuth">GeneSleuth</a></h3>
+    <div class="label"><h3><a href="https://github.com/mabdulrehman08/GeneSleuth">GeneSleuth</a></h3><a class="src" href="https://github.com/mabdulrehman08/GeneSleuth">GitHub &#8599;</a></div>
     <p class="headline">Hunts for the cause a blood test can miss.</p>
     <p>When a child has epilepsy and genetic testing finds nothing, the cause can be a variant that only breaks a gene in the brain, which a blood test can miss. At Google DeepMind’s Gemini 4 hackathon in NYC, I built an AI agent that hunts for that cause, using DeepMind’s AlphaGenome to predict which rare variant breaks a gene in the brain.</p>
     <p>I tested it on 20 cases where I knew the answer, and fixed a flaw that would have let the AI guess the answer instead of working it out.</p>
   </section>
   <section class="study">
-    <h3><a href="https://youtu.be/znGuICb0Khc">Voice AI Check-in Agent</a></h3>
+    <div class="label"><h3><a href="https://youtu.be/znGuICb0Khc">Voice AI Check-in Agent</a></h3><a class="src" href="https://youtu.be/znGuICb0Khc">Video &#8599;</a></div>
     <p class="headline">Team updates, without chasing anyone.</p>
     <p>Nobody wants to type a weekly update on their feet. But almost anyone can talk for one minute. This voice agent calls each person on a team, asks what they’re working on, how busy they are, and what’s holding them up. Then it logs their answers to the manager’s Google Sheet and suggests what the manager should do next.</p>
     <p>I built it for deployment teams, the people who get a company’s software working for each new customer. But it works anywhere a manager needs updates from people out in the field, like service technicians, home health aides, and sales reps on the road.</p>
@@ -226,7 +239,7 @@
     </div>
   </section>
   <section class="study">
-    <h3><a href="https://github.com/haiderekarrar/thePlausibilityTrap">The Plausibility Trap</a></h3>
+    <div class="label"><h3><a href="https://github.com/haiderekarrar/thePlausibilityTrap">The Plausibility Trap</a></h3><a class="src" href="https://github.com/haiderekarrar/thePlausibilityTrap">GitHub &#8599;</a></div>
     <p class="headline">Could AI make the call I made?</p>
     <p>I gave AI agents the same $220K cash offer I faced in Minnesota, without telling them how I responded, and fed them the 586 emails and messages I had at the time through a Python pipeline with redaction, validation, and 22 unit tests. Along the way, I caught a bug that was corrupting the text before scoring.</p>
   </section>
