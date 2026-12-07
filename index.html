@@ -59,6 +59,8 @@
     line-height: 1.5;
     max-width: 34em;
   }
+  .creds span { white-space: nowrap; }
+  .creds { margin: 0.5rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.5; max-width: 40em; }
   a {
     color: var(--pine);
     text-decoration-thickness: 1px;
@@ -195,11 +197,12 @@
   <h1>Haider Gilani</h1>
   <p class="where"><span class="here">40.71°N 74.01°W</span>New York, NY</p>
   <p class="summary">Computer science graduate who fixes messy operations, hands-on and with AI.</p>
+  <p class="creds"><span>Fordham CS ’26</span> · <span>Palantir Foundry &amp; AIP Certified (6&nbsp;completions)</span> · <span>U.S. Citizen</span><br>Seeking AI implementation, deployment and operations roles in NYC</p>
 
   <ul class="links">
-    <li><a class="resume-link" href="/resume.pdf">Resume (PDF)</a></li>
-    <li><a href="https://www.linkedin.com/in/haidergilani">LinkedIn</a></li>
-    <li><a href="https://github.com/haiderekarrar">GitHub</a></li>
+    <li><a class="resume-link" href="/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+    <li><a href="https://www.linkedin.com/in/haidergilani" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/haiderekarrar" target="_blank" rel="noopener">GitHub</a></li>
     <li><a href="mailto:h@haidergilani.com">h@haidergilani.com</a></li>
   </ul>
 
@@ -211,13 +214,13 @@
     <p>Of everything I found, I’m focusing on the two biggest money leaks he already wants fixed. The delivery apps take 30% of every order they bring in. And to make sure his suppliers aren’t overcharging him, he drives to stores like Restaurant Depot to compare prices. I’m starting with a tool that reads his supplier invoices and flags any price increase.</p>
   </section>
   <section class="study">
-    <h3><a href="https://github.com/mabdulrehman08/GeneSleuth">GeneSleuth</a></h3>
+    <h3><a href="https://github.com/mabdulrehman08/GeneSleuth" target="_blank" rel="noopener">GeneSleuth</a></h3>
     <p class="headline">Hunts for the cause a blood test can miss.</p>
     <p>When a child has epilepsy and genetic testing finds nothing, the cause can be a variant that only breaks a gene in the brain, which a blood test can miss. At Google DeepMind’s Gemini 4 hackathon in NYC, I built an AI agent that hunts for that cause, using DeepMind’s AlphaGenome to predict which rare variant breaks a gene in the brain.</p>
     <p>I tested it on 20 cases where I knew the answer, and fixed a flaw that would have let the AI guess the answer instead of working it out.</p>
   </section>
   <section class="study">
-    <h3><a href="https://youtu.be/znGuICb0Khc">Voice AI Check-in Agent</a></h3>
+    <h3><a href="https://youtu.be/znGuICb0Khc" target="_blank" rel="noopener">Voice AI Check-in Agent</a></h3>
     <p class="headline">Team updates, without chasing anyone.</p>
     <p>Nobody wants to type a weekly update on their feet. But almost anyone can talk for one minute. This voice agent calls each person on a team, asks what they’re working on, how busy they are, and what’s holding them up. Then it logs their answers to the manager’s Google Sheet and suggests what the manager should do next.</p>
     <p>I built it for deployment teams, the people who get a company’s software working for each new customer. But it works anywhere a manager needs updates from people out in the field, like service technicians, home health aides, and sales reps on the road.</p>
@@ -226,7 +229,7 @@
     </div>
   </section>
   <section class="study">
-    <h3><a href="https://github.com/haiderekarrar/thePlausibilityTrap">The Plausibility Trap</a></h3>
+    <h3><a href="https://github.com/haiderekarrar/thePlausibilityTrap" target="_blank" rel="noopener">The Plausibility Trap</a></h3>
     <p class="headline">Could AI make the call I made?</p>
     <p>I gave AI agents the same $220K cash offer I faced in Minnesota, without telling them how I responded, and fed them the 586 emails and messages I had at the time through a Python pipeline with redaction, validation, and 22 unit tests. Along the way, I caught a bug that was corrupting the text before scoring.</p>
   </section>
@@ -266,7 +269,7 @@
         <details class="more">
           <summary>How I did it</summary>
           <p>I’d never worked in real estate, so I interviewed dozens of agents over months until I found one who was a level above the rest. Agents called $150K the ceiling, and the first two offers were exactly that. I re-scoped the $78K repair quote to about $18K, then spent just $1,105 on what the sale actually needed, calling contractor after contractor until debris removal cost $470 against quotes over $2,000. Then I countered a $220K cash offer at $232K and we agreed on $226K.</p>
-          <p>The hardest part was the tenant. I talked him into leaving early without forcing him out, but the trouble didn’t stop. Days before closing, the electrical meter was torn out. I had it replaced for $1,176 against a $2,550 quote. And when I missed the mail truck with the closing documents, I took the subway downtown, found another one, and met the same-day deadline.</p>
+          <p>The hardest part was the tenant. I talked him into leaving early without forcing him out, but the trouble didn’t stop. After the final offer arrived, the electrical meter was torn out. I had it replaced for $1,176 against a $2,550 quote. And when I missed the mail truck with the closing documents, I took the subway downtown, found another one, and met the same-day deadline.</p>
         </details>
       </div>
     </li>
@@ -274,7 +277,7 @@
 
   <footer>
     <p>Fordham University, B.S. Computer Science, 2026</p>
-    <p><a href="https://www.linkedin.com/in/haidergilani/details/certifications/">Palantir Foundry &amp; AIP: Builder Foundations Certified (6 completions, 2026)</a></p>
+    <p><a href="https://www.linkedin.com/in/haidergilani/details/certifications/" target="_blank" rel="noopener">Palantir Foundry &amp; AIP: Builder Foundations Certified (6 completions, 2026)</a></p>
   </footer>
 </main>
 </body>
