@@ -52,6 +52,8 @@
     line-height: 1;
     letter-spacing: -0.02em;
   }
+  .creds { margin: 0.85rem 0 0; color: var(--pine); font-weight: 400; font-size: 1.05rem; line-height: 1.45; }
+  .creds + .where { margin-top: 0.3rem; }
   .where { margin: 0.9rem 0 0; color: var(--muted); font-size: 1rem; }
   .summary {
     margin: 0.9rem 0 0;
@@ -173,14 +175,6 @@
   .coord { font-size: 1.05rem; letter-spacing: 0.02em; }
 
   .where .here { color: var(--pine); font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; margin-right: 0.5rem; }
-  footer {
-    margin-top: 3rem;
-    padding-top: 1.25rem;
-    border-top: 1px solid var(--rule);
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-  footer p { margin: 0.2rem 0 0; }
 
   @media (max-width: 34rem) {
     body { font-size: 17px; }
@@ -193,8 +187,9 @@
 <body>
 <main>
   <h1>Haider Gilani</h1>
+  <p class="creds">Fordham CS ’26, Palantir Foundry &amp; AIP Certified, U.S.&nbsp;Citizen</p>
   <p class="where"><span class="here">40.71°N 74.01°W</span>New York, NY</p>
-  <p class="summary">Computer science graduate who fixes messy operations, hands-on and with AI.</p>
+  <p class="summary">Computer science graduate who fixes messy operations, hands-on and with AI. Looking for AI implementation, deployment and operations roles in NYC.</p>
 
   <ul class="links">
     <li><a class="resume-link" href="/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
@@ -272,10 +267,6 @@
     </li>
   </ul>
 
-  <footer>
-    <p>Fordham University, B.S. Computer Science, 2026</p>
-    <p><a href="https://www.linkedin.com/in/haidergilani/details/certifications/" target="_blank" rel="noopener">Palantir Foundry &amp; AIP: Builder Foundations Certified (6 completions, 2026)</a></p>
-  </footer>
 </main>
 </body>
 </html>
