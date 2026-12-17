@@ -100,6 +100,8 @@
     background: #E8EBEE;
     border: 1px solid var(--rule);
   }
+  .photo { margin: 1.1rem 0 0; }
+  .photo img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--rule); background: #E8EBEE; }
   .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   h2 {
     margin: 4rem 0 0;
@@ -214,6 +216,9 @@
     <h3>Kabobeesh and Gaetano’s (in progress)</h3>
     <p class="headline">Building something a business actually uses.</p>
     <p>I’m working with three Philadelphia restaurants to find where AI actually helps. At Kabobeesh, the delivery apps take 30% of every order and the owner drives to stores to check supplier prices, so I’m building a tool that flags supplier price increases. At a third shop, asked to add food photos, I first checked its 6 delivery app menus against its register. Each was missing about half of what it sells.</p>
+    <figure class="photo">
+      <img src="images/counter.jpg" width="1408" height="938" loading="lazy" alt="My laptop on a pizza shop counter showing the menu audit spreadsheet, with the owner making pizza behind it.">
+    </figure>
     <details class="more">
       <summary>How I did it</summary>
       <p>I talked with the counter staff before the owner. I dropped my idea for an AI phone agent once I learned most callers are older South Asian regulars who’d rather talk to a person. Two counters running on separate systems looked like a flaw, until the owner explained it’s on purpose. Sending tea customers to the bakery counter puts them in front of the cakes. At the third shop, the apps also listed dishes it doesn’t sell, with prices differing by app, so I built one tracker to bring all 6 menus in line with the register.</p>
