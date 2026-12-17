@@ -81,6 +81,7 @@
     list-style: none;
     font-weight: 700;
   }
+  .links-end { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); font-size: 0.9rem; }
   .links li { display: flex; align-items: center; }
   .resume-link {
     display: inline-block;
@@ -202,7 +203,7 @@
   <h1>Haider Gilani</h1>
   <p class="creds">Fordham CS ’26, Certified Palantir Foundry Aware Professional, U.S.&nbsp;Citizen</p>
   <p class="where"><span class="here">40.71°N 74.01°W</span>New York, NY</p>
-  <p class="summary">Computer science graduate who fixes messy operations, hands-on and with AI. Looking for AI implementation, deployment and operations roles in NYC.</p>
+  <p class="summary">Computer science graduate who fixes messy operations, hands-on and with AI. Now building AI tools for three restaurants, after leading 40–50 workers through a 60-day restoration and selling a trashed property for $76K above every prior offer.</p>
 
   <ul class="links">
     <li><a class="resume-link" href="/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
@@ -214,8 +215,8 @@
   <h2>What I've built</h2>
   <section class="study">
     <h3>Kabobeesh and Gaetano’s (in progress)</h3>
-    <p class="headline">Building something a business actually uses.</p>
-    <p>I’m working with three Philadelphia restaurants to find where AI actually helps. At Kabobeesh, the delivery apps take 30% of every order and the owner drives to stores to check supplier prices, so I’m building a tool that flags supplier price increases. At a third shop, asked to add food photos, I first checked its 6 delivery app menus against its register. Each was missing about half of what it sells.</p>
+    <p class="headline">Found half the menu missing from every delivery app.</p>
+    <p>I’m working with three Philadelphia restaurants to find where AI actually helps. At Kabobeesh, the delivery apps take 30% of every order and the owner drives to stores to check supplier prices, so I’m building a tool that flags supplier price increases. At a third shop, while working out which dishes needed photos, I noticed its 6 delivery app menus didn’t match each other or its register, in dishes or prices.</p>
     <figure class="photo">
       <img src="images/counter.jpg" width="1408" height="938" loading="lazy" alt="My laptop on a pizza shop counter showing the menu audit spreadsheet, with the owner making pizza behind it.">
     </figure>
@@ -227,17 +228,24 @@
   <section class="study">
     <h3><a href="https://github.com/mabdulrehman08/GeneSleuth" target="_blank" rel="noopener">GeneSleuth</a></h3>
     <p class="headline">Hunts for the cause a blood test can miss.</p>
-    <p>When a child has epilepsy and genetic testing finds nothing, the cause can be a variant that only breaks a gene in the brain, which a blood test can miss. At Google DeepMind’s Gemini 4 hackathon in NYC, I built an AI agent that hunts for that cause, using DeepMind’s AlphaGenome to predict which rare variant breaks a gene in the brain.</p>
-    <p>I tested it on 20 cases where I knew the answer, and fixed a flaw that would have let the AI guess the answer instead of working it out.</p>
+    <p>When genetic testing can’t explain a child’s epilepsy, the cause may be a DNA change that only breaks a gene in the brain. At Google DeepMind’s Gemini 4 hackathon in NYC, I built an AI agent that hunts for it.</p>
+    <details class="more">
+      <summary>How I did it</summary>
+      <p>The agent uses DeepMind’s AlphaGenome to predict which rare DNA change breaks a gene in the brain, which a blood test can miss. I tested it on 20 cases where I knew the answer, and fixed a flaw that would have let the AI guess the answer instead of working it out.</p>
+    </details>
   </section>
   <section class="study">
     <h3><a href="https://youtu.be/znGuICb0Khc" target="_blank" rel="noopener">Voice AI Check-in Agent</a></h3>
     <p class="headline">Team updates, without chasing anyone.</p>
-    <p>Nobody wants to type a weekly update on their feet. But almost anyone can talk for one minute. This voice agent calls each person on a team, asks what they’re working on, how busy they are, and what’s holding them up. Then it logs their answers to the manager’s Google Sheet and suggests what the manager should do next.</p>
-    <p>I built it for deployment teams, the people who get a company’s software working for each new customer. But it works anywhere a manager needs updates from people out in the field, like service technicians, home health aides, and sales reps on the road.</p>
+    <p>This voice agent calls each person on a team for a one-minute check-in, then logs what they’re working on and what’s holding them up to the manager’s Google Sheet.</p>
     <div class="video">
       <iframe src="https://www.youtube-nocookie.com/embed/znGuICb0Khc" title="Voice AI Check-in Agent demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
+    <details class="more">
+      <summary>How I did it</summary>
+      <p>Nobody wants to type a weekly update on their feet, but almost anyone can talk for one minute. The agent asks what they’re working on, how busy they are and what’s in their way, then suggests what the manager should do next.</p>
+      <p>I built it for deployment teams, the people who get a company’s software working for each new customer. But it works anywhere a manager needs updates from people out in the field, like service technicians, home health aides and sales reps on the road.</p>
+    </details>
   </section>
   <section class="study">
     <h3><a href="https://github.com/haiderekarrar/thePlausibilityTrap" target="_blank" rel="noopener">The Plausibility Trap</a></h3>
@@ -301,6 +309,11 @@
     </div>
   </div>
 
+  <ul class="links links-end">
+    <li><a href="/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+    <li><a href="https://www.linkedin.com/in/haidergilani" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:h@haidergilani.com">h@haidergilani.com</a></li>
+  </ul>
 </main>
 </body>
 </html>
